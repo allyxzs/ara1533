@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "date": "2026-09-04",
+      "type": "delay",
+      "title": "Foundation delivered 18 days late",
+      "delayDays": 18,
+      "cost": 4200,
+      "evidence": true,
+      "responsible": "builder"
+    },
+    {
+      "date": "2026-10-11",
+      "type": "defect",
+      "title": "Bathroom leak after handover",
+      "delayDays": 0,
+      "cost": 2600,
+      "evidence": true,
+      "responsible": "builder"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "delay",
+      "title": "Facade painting stopped for 9 days",
+      "delayDays": 9,
+      "cost": 1500,
+      "evidence": false,
+      "responsible": "builder"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "change",
+      "title": "Owner requested extra outlets",
+      "delayDays": 3,
+      "cost": 900,
+      "evidence": true,
+      "responsible": "owner"
+    }
+  ]
+}
